@@ -1,0 +1,16 @@
+<svg width="760" height="220" viewBox="0 0 760 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Crovia Sentinel logo on light backgrounds</title>
+  <desc id="desc">Dark wordmark variant for light Crovia Sentinel interfaces.</desc>
+  <rect width="760" height="220" rx="28" fill="#FFFFFF"/>
+  <g transform="translate(28 22)">
+    <rect width="176" height="176" rx="42" fill="#061A3A"/>
+    <path d="M88 20L143 41V82C143 118 122 148 88 168C54 148 33 118 33 82V41L88 20Z" fill="#F97316"/>
+    <path d="M88 38L128 54V83C128 110 113 134 88 150C63 134 48 110 48 83V54L88 38Z" fill="#0B2554"/>
+    <path d="M94 61L64 99H84L76 136L115 87H92L94 61Z" fill="#FFFFFF"/>
+    <path d="M102 59L77 91H96L91 113L115 82H99L102 59Z" fill="#F97316"/>
+  </g>
+  <text x="236" y="96" fill="#061A3A" font-family="Inter, Instrument Sans, Segoe UI, Arial, sans-serif" font-size="58" font-weight="850" letter-spacing="0">CROVIA</text>
+  <text x="239" y="143" fill="#C2410C" font-family="Inter, Instrument Sans, Segoe UI, Arial, sans-serif" font-size="34" font-weight="780" letter-spacing="8">SENTINEL</text>
+  <path d="M239 162H548" stroke="#0B2554" stroke-width="10" stroke-linecap="round"/>
+  <path d="M570 162H650" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+</svg>

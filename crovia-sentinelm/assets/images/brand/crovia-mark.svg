@@ -1,0 +1,10 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Crovia Sentinel mark</title>
+  <desc id="desc">Shield monogram for the Crovia Sentinel public safety platform.</desc>
+  <rect width="256" height="256" rx="56" fill="#061A3A"/>
+  <path d="M128 28L202 56V112C202 160 174 200 128 226C82 200 54 160 54 112V56L128 28Z" fill="#F97316"/>
+  <path d="M128 49L183 70V113C183 149 163 180 128 201C93 180 73 149 73 113V70L128 49Z" fill="#0B2554"/>
+  <path d="M136 77L95 128H123L111 178L163 112H133L136 77Z" fill="#FFFFFF"/>
+  <path d="M147 74L113 117H139L132 148L164 107H143L147 74Z" fill="#F97316"/>
+  <path d="M91 103C99 86 112 76 128 72C118 92 112 112 110 131H82C83 120 86 110 91 103Z" fill="#FFFFFF" fill-opacity="0.18"/>
+</svg>
