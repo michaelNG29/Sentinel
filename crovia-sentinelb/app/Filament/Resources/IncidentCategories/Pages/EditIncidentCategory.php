@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Filament\Resources\IncidentCategories\Pages;
+
+use App\Filament\Resources\IncidentCategories\IncidentCategoryResource;
+use Filament\Actions\DeleteAction;
+use Filament\Resources\Pages\EditRecord;
+
+class EditIncidentCategory extends EditRecord
+{
+    protected static string $resource = IncidentCategoryResource::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            DeleteAction::make(),
+        ];
+    }
+}

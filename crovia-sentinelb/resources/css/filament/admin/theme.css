@@ -1,0 +1,223 @@
+@import '/vendor/filament/filament/resources/css/theme.css';
+
+.fi-sidebar{
+    background: #0d204d;
+}
+
+.fi-topbar{
+    border-bottom: 2px solid #f59e0b;
+}
+
+.fi-simple-layout {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgba(3, 12, 32, 0.28) 0%, rgba(7, 24, 58, 0.34) 45%, rgba(6, 26, 58, 0.96) 45%, rgba(5, 18, 44, 0.98) 100%),
+        url('/images/public/agent-login.png') center / cover no-repeat;
+}
+
+.fi-simple-layout::before {
+    content: '';
+    position: fixed;
+    inset: 24px auto 24px 24px;
+    width: min(46vw, 680px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 28px;
+    background:
+        linear-gradient(180deg, rgba(5, 18, 44, 0), rgba(3, 12, 32, 0.18)),
+        url('/images/public/agent-login.png') center / cover no-repeat;
+    box-shadow: 0 32px 90px -38px rgba(2, 6, 23, 0.82);
+}
+
+@media (hover: hover) and (min-width: 1024px) {
+    .fi-sidebar {
+        position: fixed;
+        inset: 0 auto 0 0;
+        z-index: 60;
+        width: 5.25rem !important;
+        overflow-x: hidden;
+        border-right: 1px solid rgba(148, 163, 184, 0.16);
+        box-shadow: 14px 0 38px -32px rgba(2, 6, 23, 0.9);
+        transition: width 180ms ease, box-shadow 180ms ease;
+    }
+
+    .fi-sidebar:hover,
+    .fi-sidebar:focus-within {
+        width: 18rem !important;
+        box-shadow: 28px 0 70px -40px rgba(2, 6, 23, 0.95);
+    }
+
+    .fi-sidebar-nav {
+        overflow-x: hidden;
+    }
+
+    .fi-sidebar .fi-sidebar-item {
+        justify-content: center;
+    }
+
+    .fi-sidebar:hover .fi-sidebar-item,
+    .fi-sidebar:focus-within .fi-sidebar-item {
+        justify-content: flex-start;
+    }
+
+    .fi-sidebar .fi-logo,
+    .fi-sidebar .fi-sidebar-item-label,
+    .fi-sidebar .fi-sidebar-group-label,
+    .fi-sidebar .fi-sidebar-header span {
+        max-width: 0;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateX(-8px);
+        transition: opacity 160ms ease, transform 160ms ease, max-width 160ms ease;
+        white-space: nowrap;
+    }
+
+    .fi-sidebar:hover .fi-logo,
+    .fi-sidebar:focus-within .fi-logo,
+    .fi-sidebar:hover .fi-sidebar-item-label,
+    .fi-sidebar:focus-within .fi-sidebar-item-label,
+    .fi-sidebar:hover .fi-sidebar-group-label,
+    .fi-sidebar:focus-within .fi-sidebar-group-label,
+    .fi-sidebar:hover .fi-sidebar-header span,
+    .fi-sidebar:focus-within .fi-sidebar-header span {
+        max-width: 220px;
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateX(0);
+    }
+
+    .fi-main {
+        margin-left: 5.25rem;
+        transition: margin-left 180ms ease;
+    }
+}
+
+@media (max-width: 1023px) {
+    .fi-sidebar {
+        width: auto !important;
+        box-shadow: none;
+    }
+}
+
+.fi-simple-layout::after {
+    content: '';
+    position: fixed;
+    left: 56px;
+    bottom: 56px;
+    z-index: 1;
+    width: 320px;
+    height: 94px;
+    background: url('/images/brand/crovia-logo-light.svg') left center / contain no-repeat;
+    filter: drop-shadow(0 18px 34px rgba(2, 6, 23, 0.5));
+}
+
+.fi-simple-main-ctn {
+    position: relative;
+    z-index: 2;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: 100vh;
+    padding: 32px clamp(24px, 6vw, 96px) 32px calc(min(46vw, 680px) + 56px);
+}
+
+.fi-simple-main {
+    border: 1px solid rgba(147, 197, 253, 0.24);
+    border-radius: 28px;
+    background: rgba(6, 26, 58, 0.94);
+    box-shadow: 0 30px 90px -42px rgba(2, 6, 23, 0.72);
+    backdrop-filter: blur(18px);
+}
+
+.fi-simple-main .fi-logo {
+    color: #f8fafc;
+}
+
+.fi-simple-header-heading {
+    color: #f8fafc;
+    letter-spacing: 0;
+}
+
+.fi-simple-header-subheading {
+    color: #bfdbfe;
+}
+
+.fi-simple-main .fi-fo-field-wrp-label,
+.fi-simple-main .fi-fo-field-wrp-label span,
+.fi-simple-main .fi-checkbox-list-option-label,
+.fi-simple-main .fi-checkbox-label,
+.fi-simple-main .fi-fieldset-legend,
+.fi-simple-main label {
+    color: #eff6ff;
+}
+
+.fi-simple-main .fi-fo-field-wrp-hint,
+.fi-simple-main .fi-fo-field-wrp-helper-text,
+.fi-simple-main .fi-fo-field-wrp-description {
+    color: #bfdbfe;
+}
+
+.fi-simple-main .fi-input-wrp,
+.fi-simple-main .fi-select-input,
+.fi-simple-main .fi-textarea {
+    background: #f8fafc;
+    border-color: rgba(147, 197, 253, 0.34);
+    color: #0f172a;
+}
+
+.fi-simple-main .fi-input,
+.fi-simple-main input,
+.fi-simple-main select,
+.fi-simple-main textarea {
+    color: #0f172a;
+}
+
+.fi-simple-main .fi-input::placeholder,
+.fi-simple-main input::placeholder,
+.fi-simple-main textarea::placeholder {
+    color: #64748b;
+}
+
+.fi-simple-main .fi-link,
+.fi-simple-main a {
+    color: #bfdbfe;
+}
+
+.fi-simple-main .fi-link:hover,
+.fi-simple-main a:hover {
+    color: #ffffff;
+}
+
+.fi-btn-color-primary {
+    --c-400: 96, 165, 250;
+    --c-500: 37, 99, 235;
+    --c-600: 29, 78, 216;
+}
+
+.fi-simple-main .fi-btn-color-primary {
+    background: #1d4ed8;
+    color: #ffffff;
+    box-shadow: 0 18px 42px -24px rgba(96, 165, 250, 0.65);
+}
+
+.fi-simple-main .fi-btn-color-primary:hover {
+    background: #1e40af;
+}
+
+@media (max-width: 1024px) {
+    .fi-simple-layout {
+        background:
+            linear-gradient(180deg, rgba(3, 12, 32, 0.84), rgba(6, 26, 58, 0.98) 42%),
+            url('/images/public/agent-login.png') center / cover no-repeat;
+    }
+
+    .fi-simple-layout::before,
+    .fi-simple-layout::after {
+        display: none;
+    }
+
+    .fi-simple-main-ctn {
+        justify-content: center;
+        padding: 32px 20px;
+    }
+}
